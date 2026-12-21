@@ -1,7 +1,18 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% block title %}VolunteerMatch AI{% endblock %}</title>
+<title>{% block title %}VolunteerMatch AI — Find Volunteering That Fits You{% endblock %}</title>
+<meta name="description" content="VolunteerMatch AI matches volunteers with NGO community-service opportunities using AI compatibility scores based on skills, interests, availability and experience.">
+<meta name="keywords" content="VolunteerMatch AI, volunteering, NGO, volunteer opportunities, community service, AI matching">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://volunteermatch-ai-lajd.onrender.com{{ request.path }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VolunteerMatch AI">
+<meta property="og:title" content="VolunteerMatch AI — Find Volunteering That Fits You">
+<meta property="og:description" content="AI-powered matching of volunteers with NGO opportunities — compatibility scores with explained recommendations, scheduling, tasks and feedback.">
+<meta property="og:url" content="https://volunteermatch-ai-lajd.onrender.com{{ request.path }}">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"VolunteerMatch AI","url":"https://volunteermatch-ai-lajd.onrender.com/","description":"AI-powered platform matching volunteers with NGO community-service opportunities."}</script>
 <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head><body>
 <header class="nav"><a class="logo" href="{{ url_for('index') }}">🤝 VolunteerMatch <span>AI</span></a>
