@@ -263,6 +263,28 @@ def health():
     return {"status": "ok", "app": "VolunteerMatch AI"}
 
 
+SITE_URL = "https://volunteermatch-ai-lajd.onrender.com"
+
+
+@app.route("/robots.txt")
+def robots():
+    body = ("User-agent: *\nAllow: /\n"
+            f"Sitemap: {SITE_URL}/sitemap.xml\n")
+    return body, 200, {"Content-Type": "text/plain"}
+
+
+@app.route("/sitemap.xml")
+def sitemap():
+    paths = ["/", "/opportunities", "/signup", "/login"]
+    urls = "".join(
+        f"<url><loc>{SITE_URL}{p}</loc><changefreq>weekly</changefreq></url>"
+        for p in paths)
+    body = ('<?xml version="1.0" encoding="UTF-8"?>'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+            f"{urls}</urlset>")
+    return body, 200, {"Content-Type": "application/xml"}
+
+
 @app.route("/")
 def index():
     stats = {
